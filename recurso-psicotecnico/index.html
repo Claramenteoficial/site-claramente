@@ -70,14 +70,15 @@
        RECURSO PSICOTÉCNICO — DESIGN PREMIUM & ALINHADO
     ══════════════════════════════════════════════ */
 
-    /* Hero Principal */
+    /* Hero Principal Centralizado */
     .rc-hero {
-      background: radial-gradient(circle at 85% 15%, rgba(0, 123, 255, 0.18) 0%, transparent 55%),
+      background: radial-gradient(circle at 50% 20%, rgba(0, 123, 255, 0.22) 0%, transparent 60%),
                   linear-gradient(135deg, #091322 0%, #0d223f 50%, #0c2b54 100%);
       color: var(--white);
       padding: clamp(140px, 16vw, 200px) 0 clamp(90px, 11vw, 140px);
       position: relative;
       overflow: hidden;
+      text-align: center;
     }
 
     .rc-hero .container { position: relative; z-index: 2; }
@@ -93,7 +94,7 @@
       font-size: 0.82rem;
       font-weight: 700;
       color: #93c5fd;
-      margin-bottom: 30px;
+      margin: 0 auto 30px auto;
       backdrop-filter: blur(10px);
       text-transform: uppercase;
       letter-spacing: 0.08em;
@@ -109,8 +110,9 @@
       font-weight: 900;
       line-height: 1.15;
       max-width: 860px;
-      margin-bottom: 26px;
+      margin: 0 auto 26px auto;
       letter-spacing: -0.025em;
+      text-align: center;
     }
 
     .rc-hero h1 em {
@@ -126,8 +128,9 @@
       line-height: 1.8;
       color: rgba(255, 255, 255, 0.82);
       max-width: 720px;
-      margin-bottom: 40px;
+      margin: 0 auto 40px auto;
       font-weight: 400;
+      text-align: center;
     }
 
     .rc-hero-ctas {
@@ -135,6 +138,7 @@
       gap: 16px;
       flex-wrap: wrap;
       align-items: center;
+      justify-content: center;
     }
 
     .rc-btn-primary {
@@ -184,12 +188,13 @@
     .rc-hero-trust {
       display: flex;
       gap: 32px;
-      margin-top: 48px;
+      margin: 48px auto 0 auto;
       padding-top: 32px;
       border-top: 1px solid rgba(255, 255, 255, 0.12);
       flex-wrap: wrap;
       font-size: 0.92rem;
       color: rgba(255, 255, 255, 0.75);
+      justify-content: center;
     }
 
     .rc-trust-item {
@@ -204,11 +209,12 @@
     }
 
     .rc-hero-note {
-      margin-top: 22px;
+      margin: 22px auto 0 auto;
       font-size: 0.8rem;
       color: rgba(255, 255, 255, 0.45);
       max-width: 650px;
       font-style: italic;
+      text-align: center;
     }
 
     /* Seções Gerais */
@@ -270,7 +276,7 @@
 
     .rc-section.bg-dark .rc-header p { color: rgba(255, 255, 255, 0.75); }
 
-    /* Cards de Conexão Emocional */
+    /* Cards de Conexão Emocional Centralizados */
     .rc-emo-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -287,6 +293,8 @@
       box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
       display: flex;
       flex-direction: column;
+      align-items: center;
+      text-align: center;
     }
 
     .rc-emo-card:hover {
@@ -296,15 +304,15 @@
     }
 
     .rc-icon-badge {
-      width: 52px;
-      height: 52px;
-      border-radius: 14px;
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
       background: #e8f3ff;
       color: var(--blue-dark);
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 20px;
+      margin: 0 auto 20px auto;
       flex-shrink: 0;
     }
 
@@ -376,13 +384,98 @@
       margin-top: 2px;
     }
 
-    /* Cards Como Posso Ajudar */
-    .rc-help-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 28px;
+    /* ══════════════════════════════════════════════
+       CARROSSEL / SLIDER COM SETAS LATERAIS
+    ══════════════════════════════════════════════ */
+    .rc-carousel-container {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 100%;
     }
 
+    .rc-carousel-track {
+      display: flex;
+      gap: 24px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding: 16px 8px 24px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+    }
+
+    .rc-carousel-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* Exibe 3 cards no desktop com folga; o 4º card aparece ao clicar na seta */
+    .rc-carousel-track > * {
+      flex: 0 0 calc(33.333% - 16px);
+      scroll-snap-align: start;
+    }
+
+    @media (max-width: 1024px) {
+      .rc-carousel-track > * {
+        flex: 0 0 calc(50% - 12px);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .rc-carousel-track > * {
+        flex: 0 0 calc(88% - 8px);
+      }
+    }
+
+    .rc-slider-arrow {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 1.5px solid #bfdbfe;
+      color: var(--blue-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(0, 86, 210, 0.15);
+      cursor: pointer;
+      transition: all 0.25s ease;
+      z-index: 10;
+      flex-shrink: 0;
+      outline: none;
+    }
+
+    .rc-slider-arrow:hover {
+      background: var(--blue);
+      color: #ffffff;
+      border-color: var(--blue);
+      transform: scale(1.1);
+      box-shadow: 0 8px 24px rgba(0, 123, 255, 0.35);
+    }
+
+    .rc-slider-arrow:active {
+      transform: scale(0.96);
+    }
+
+    .rc-slider-arrow.prev {
+      margin-right: 14px;
+    }
+
+    .rc-slider-arrow.next {
+      margin-left: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .rc-slider-arrow {
+        width: 38px;
+        height: 38px;
+      }
+      .rc-slider-arrow.prev { margin-right: 6px; }
+      .rc-slider-arrow.next { margin-left: 6px; }
+    }
+
+    /* Cards Como Posso Ajudar (Centralizados) */
     .rc-help-card {
       background: var(--white);
       border-radius: var(--r-lg);
@@ -391,7 +484,9 @@
       transition: all 0.3s var(--ease);
       display: flex;
       flex-direction: column;
-      position: relative;
+      align-items: center;
+      text-align: center;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
     }
 
     .rc-help-card:hover {
@@ -401,15 +496,15 @@
     }
 
     .rc-help-card .help-badge {
-      width: 58px;
-      height: 58px;
-      border-radius: 16px;
+      width: 60px;
+      height: 60px;
+      border-radius: 18px;
       background: linear-gradient(135deg, #e8f3ff, #dbeafe);
       color: var(--blue-dark);
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 22px;
+      margin: 0 auto 22px auto;
     }
 
     .rc-help-card h4 {
@@ -426,13 +521,7 @@
       line-height: 1.7;
     }
 
-    /* Steps Timeline */
-    .rc-steps-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 28px;
-    }
-
+    /* Steps Timeline (Centralizados) */
     .rc-step {
       padding: 36px 28px;
       border-radius: var(--r-lg);
@@ -443,6 +532,7 @@
       flex-direction: column;
       align-items: center;
       text-align: center;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
     }
 
     .rc-step:hover {
@@ -462,7 +552,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 20px;
+      margin: 0 auto 20px auto;
       box-shadow: 0 6px 20px rgba(0, 123, 255, 0.3);
     }
 
@@ -495,9 +585,7 @@
       gap: 12px;
     }
 
-    /* ══════════════════════════════════════════════
-       ICONES PREMIUM PARA CARREIRAS POLICIAIS
-    ══════════════════════════════════════════════ */
+    /* Carreiras Policiais (Centralizadas) */
     .rc-whom-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -512,7 +600,8 @@
       transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
       display: flex;
       flex-direction: column;
-      align-items: flex-start;
+      align-items: center;
+      text-align: center;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
     }
 
@@ -531,7 +620,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 22px;
+      margin: 0 auto 22px auto;
       box-shadow: 0 6px 16px rgba(15, 39, 74, 0.25);
       border: 1px solid rgba(96, 165, 250, 0.3);
       transition: all 0.3s var(--ease);
@@ -867,7 +956,7 @@
 
 
   <!-- ══════════════════════════════════════════════
-       1. HERO — PRIMEIRA DOBRA
+       1. HERO — CENTRALIZADO E HARMONIOSO
   ══════════════════════════════════════════════ -->
   <section class="rc-hero">
     <div class="container">
@@ -991,7 +1080,7 @@
 
 
   <!-- ══════════════════════════════════════════════
-       4. COMO POSSO AJUDAR
+       4. COMO POSSO AJUDAR — SLIDER COM SETAS
   ══════════════════════════════════════════════ -->
   <section class="rc-section bg-white">
     <div class="container">
@@ -1001,38 +1090,49 @@
         <p>Apoio psicológico técnico com método, discrição e rigor em cada etapa do seu processo de recurso.</p>
       </div>
 
-      <div class="rc-help-grid">
-        <div class="rc-help-card">
-          <div class="help-badge">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+      <!-- Carrossel Interativo com Setas Laterais -->
+      <div class="rc-carousel-container">
+        <button class="rc-slider-arrow prev" onclick="slideCarousel('help-track', -1)" aria-label="Item anterior">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+
+        <div class="rc-carousel-track" id="help-track">
+          <div class="rc-help-card">
+            <div class="help-badge">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+            </div>
+            <h4>Análise inicial do edital, resultado e prazos</h4>
+            <p>Verificação imediata dos prazos de recurso, regras do certame e condições de acesso aos documentos da avaliação.</p>
           </div>
-          <h4>Análise inicial do edital, resultado e prazos</h4>
-          <p>Verificação imediata dos prazos de recurso, regras do certame e condições de acesso aos documentos da avaliação.</p>
+
+          <div class="rc-help-card">
+            <div class="help-badge">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h4>Orientação sobre a entrevista devolutiva</h4>
+            <p>Esclarecimentos detalhados sobre seus direitos na entrevista, perguntas cabíveis e solicitação dos dados da avaliação psicológica.</p>
+          </div>
+
+          <div class="rc-help-card">
+            <div class="help-badge">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><path d="m11 8 3 3-3 3"/></svg>
+            </div>
+            <h4>Exame técnico da fundamentação da banca</h4>
+            <p>Confronto entre os instrumentos aplicados, os pareceres do SATEPSI e a coerência entre o perfil exigido e os resultados apurados.</p>
+          </div>
+
+          <div class="rc-help-card">
+            <div class="help-badge">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <h4>Elaboração de documento técnico cabível</h4>
+            <p>Quando identificados elementos técnicos consistentes, elaboração de parecer fundamentado para instruir o recurso administrativo.</p>
+          </div>
         </div>
 
-        <div class="rc-help-card">
-          <div class="help-badge">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          </div>
-          <h4>Orientação sobre a entrevista devolutiva</h4>
-          <p>Esclarecimentos detalhados sobre seus direitos na entrevista, perguntas cabíveis e solicitação dos dados da avaliação psicológica.</p>
-        </div>
-
-        <div class="rc-help-card">
-          <div class="help-badge">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><path d="m11 8 3 3-3 3"/></svg>
-          </div>
-          <h4>Exame técnico da fundamentação da banca</h4>
-          <p>Confronto entre os instrumentos aplicados, os pareceres do SATEPSI e a coerência entre o perfil exigido e os resultados apurados.</p>
-        </div>
-
-        <div class="rc-help-card">
-          <div class="help-badge">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-          </div>
-          <h4>Elaboração de documento técnico cabível</h4>
-          <p>Quando identificados elementos técnicos consistentes, elaboração de parecer fundamentado para instruir o recurso administrativo.</p>
-        </div>
+        <button class="rc-slider-arrow next" onclick="slideCarousel('help-track', 1)" aria-label="Próximo item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
       </div>
 
       <div style="text-align: center; margin-top: 48px;">
@@ -1046,7 +1146,7 @@
 
 
   <!-- ══════════════════════════════════════════════
-       5. COMO FUNCIONA
+       5. COMO FUNCIONA — SLIDER COM SETAS
   ══════════════════════════════════════════════ -->
   <section class="rc-section bg-off" id="como-funciona">
     <div class="container">
@@ -1056,30 +1156,41 @@
         <p>Um fluxo transparente e objetivo para você saber exatamente o que esperar de cada etapa.</p>
       </div>
 
-      <div class="rc-steps-grid">
-        <div class="rc-step">
-          <div class="rc-step-num">1</div>
-          <h4>Contato inicial e conferência dos prazos</h4>
-          <p>Você nos envia uma mensagem informando o concurso e a data da publicação. Verificamos imediatamente a viabilidade de atendimento dentro do cronograma do edital.</p>
+      <!-- Carrossel Interativo com Setas Laterais -->
+      <div class="rc-carousel-container">
+        <button class="rc-slider-arrow prev" onclick="slideCarousel('steps-track', -1)" aria-label="Passo anterior">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+
+        <div class="rc-carousel-track" id="steps-track">
+          <div class="rc-step">
+            <div class="rc-step-num">1</div>
+            <h4>Contato inicial e conferência dos prazos</h4>
+            <p>Você nos envia uma mensagem informando o concurso e a data da publicação. Verificamos imediatamente a viabilidade de atendimento dentro do cronograma do edital.</p>
+          </div>
+
+          <div class="rc-step">
+            <div class="rc-step-num">2</div>
+            <h4>Verificação da documentação</h4>
+            <p>Análise dos documentos fornecidos pela banca e orientação sobre procedimentos previstos para obtenção do laudo ou realização da entrevista devolutiva.</p>
+          </div>
+
+          <div class="rc-step">
+            <div class="rc-step-num">3</div>
+            <h4>Análise psicológica técnica</h4>
+            <p>Exame individualizado e criterioso de cada teste, pontuação e parecer emitido, confrontando-os com as diretrizes do edital e as resoluções vigentes do CFP.</p>
+          </div>
+
+          <div class="rc-step">
+            <div class="rc-step-num">4</div>
+            <h4>Orientação e entrega técnica</h4>
+            <p>Devolutiva detalhada com o candidato. Havendo fundamentos consistentes, é entregue documento técnico estruturado para instrução do recurso administrativo.</p>
+          </div>
         </div>
 
-        <div class="rc-step">
-          <div class="rc-step-num">2</div>
-          <h4>Verificação da documentação</h4>
-          <p>Análise dos documentos fornecidos pela banca e orientação sobre procedimentos previstos para obtenção do laudo ou realização da entrevista devolutiva.</p>
-        </div>
-
-        <div class="rc-step">
-          <div class="rc-step-num">3</div>
-          <h4>Análise psicológica técnica</h4>
-          <p>Exame individualizado e criterioso de cada teste, pontuação e parecer emitido, confrontando-os com as diretrizes do edital e as resoluções vigentes do CFP.</p>
-        </div>
-
-        <div class="rc-step">
-          <div class="rc-step-num">4</div>
-          <h4>Orientação e entrega técnica</h4>
-          <p>Devolutiva detalhada com o candidato. Havendo fundamentos consistentes, é entregue documento técnico estruturado para instrução do recurso administrativo.</p>
-        </div>
+        <button class="rc-slider-arrow next" onclick="slideCarousel('steps-track', 1)" aria-label="Próximo passo">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
       </div>
 
       <div class="rc-steps-note">
@@ -1091,7 +1202,7 @@
 
 
   <!-- ══════════════════════════════════════════════
-       6. PARA QUEM É — CARREIRAS (ÍCONES PREMIUM EM VETOR)
+       6. PARA QUEM É — CARREIRAS
   ══════════════════════════════════════════════ -->
   <section class="rc-section bg-white" id="carreiras">
     <div class="container">
@@ -1216,7 +1327,7 @@
               Resolução CFP nº 08/2025
             </span>
             <span class="rc-profile-badge">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"/></svg>
               Atendimento Online em Todo o Brasil
             </span>
           </div>
@@ -1436,5 +1547,15 @@
   </div>
 
   <script src="../script.js"></script>
+  <script>
+    // Função do Slider / Carrossel para deslizar suavemente com as setas
+    function slideCarousel(id, direction) {
+      const track = document.getElementById(id);
+      if (!track) return;
+      const card = track.firstElementChild;
+      const scrollStep = card ? (card.offsetWidth + 24) * direction : 320 * direction;
+      track.scrollBy({ left: scrollStep, behavior: 'smooth' });
+    }
+  </script>
 </body>
 </html>
