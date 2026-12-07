@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://claramente.net.br/sitemap.xml
