@@ -326,7 +326,7 @@
     }
 
     .av-area-card .area-emoji { font-size: 2rem; margin-bottom: 10px; }
-    .av-area-card h4 { font-size: 0.95rem; font-weight: 700; color: var(--black); margin-bottom: 6px; }
+    .av-area-card h3 { font-size: 0.95rem; font-weight: 700; color: var(--black); margin-bottom: 6px; }
     .av-area-card p { font-size: 0.82rem; color: var(--gray-dark); line-height: 1.5; }
 
     /* How it works */
@@ -371,7 +371,7 @@
       box-shadow: var(--sh-blu);
     }
 
-    .av-step-card h4 {
+    .av-step-card h3 {
       font-size: 1.05rem;
       font-weight: 700;
       color: var(--black);
@@ -492,7 +492,7 @@
       flex-shrink: 0;
     }
 
-    .av-whom-card h4 {
+    .av-whom-card h3 {
       font-size: 0.95rem;
       font-weight: 700;
       color: var(--black);
@@ -604,18 +604,20 @@
   </style>
   <link rel="canonical" href="https://claramente.net.br/avaliacao/" />
 <link rel="stylesheet" href="../seo.css" />
+<meta name="referrer" content="no-referrer">
 </head>
 
 <body>
+<a class="cm-skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
 
   <!-- ══════════════════════════════════════════════
        NAVBAR (reutiliza o estilo do site principal)
   ══════════════════════════════════════════════ -->
-  <nav class="navbar" id="navbar">
+  <nav class="navbar" id="navbar" aria-label="Navegação principal">
     <div class="nav-container">
       <a href="../index.html" class="nav-brand" id="nav-brand-link">
         <div class="nav-seal">
-          <img src="../images/novidade.png" alt="ClaraMente Logo" class="nav-seal-img" />
+          <img src="../images/logo-256.png" alt="ClaraMente Logo" class="nav-seal-img" width="256" height="256" decoding="async" />
         </div>
         <div class="nav-brand-text">
           <span class="nav-brand-name"><span class="brand-clara">Clara</span><span class="brand-mente">Mente</span></span>
@@ -633,13 +635,13 @@
 
       <a href="https://wa.me/5561995189959?text=Ol%C3%A1%20Victor!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20Avalia%C3%A7%C3%A3o%20Neuropsicol%C3%B3gica." target="_blank" rel="noopener noreferrer"
         class="btn-nav-cta" id="nav-whatsapp-btn">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor" width="17" height="17">
           <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
         </svg>
         <span>Falar com Victor</span>
       </a>
 
-      <button class="hamburger" id="hamburger-btn" aria-label="Abrir menu" aria-expanded="false">
+      <button type="button" class="hamburger" id="hamburger-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -654,6 +656,7 @@
         class="mobile-link cta-mobile">Falar com Victor</a>
     </div>
   </nav>
+<main id="conteudo-principal" tabindex="-1">
 
   <!-- ══════════════════════════════════════════════
        HERO — Impacto emocional imediato
@@ -668,7 +671,7 @@
 
       <div class="av-hero-ctas">
         <a href="https://wa.me/5561995189959?text=Ol%C3%A1%20Victor!%20Vim%20pela%20p%C3%A1gina%20de%20avalia%C3%A7%C3%A3o%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener noreferrer" class="av-hero-btn-primary" id="hero-av-cta">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
           Solicitar informações sobre a avaliação
         </a>
         <a href="#o-que-e" class="av-hero-btn-secondary">Como funciona a avaliação ↓</a>
@@ -681,7 +684,7 @@
   <!-- ══════════════════════════════════════════════
        SEÇÃO DOR — Tocando nas feridas reais
   ══════════════════════════════════════════════ -->
-  <section class="cm-editorial-section cm-editorial-soft"><div class="cm-page-shell"><header class="cm-services-heading cm-page-heading"><span>No cotidiano</span><h2>Quando vale a pena buscar uma avaliação?</h2><p>Algumas experiências podem despertar dúvidas e motivar a busca de orientação.</p></header><div class="cm-editorial-grid"><article class="cm-editorial-card"><span class="cm-editorial-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Dificuldade para manter o foco</h3><p>Você começa várias tarefas, se distrai ou sente dificuldade de organizar prioridades.</p></article><article class="cm-editorial-card"><span class="cm-editorial-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></span><h3>Dúvidas sobre relações e estímulos</h3><p>Interações sociais, mudanças de rotina ou estímulos sensoriais podem exigir esforço.</p></article><article class="cm-editorial-card"><span class="cm-editorial-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Esquecimentos que afetam a rotina</h3><p>Perder objetos ou esquecer compromissos pode motivar uma investigação.</p></article><article class="cm-editorial-card"><span class="cm-editorial-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a8 8 0 0 1-8 8H7l-4 3V11a9 9 0 0 1 18 0Z"/></svg></span><h3>Dificuldades de aprendizagem</h3><p>Compreender como uma pessoa aprende pode orientar estratégias de apoio.</p></article></div><p class="cm-page-note">Essas experiências podem ter diferentes causas e não confirmam um diagnóstico. A avaliação investiga o contexto, a história e as hipóteses clínicas.</p><div class="cm-centered-action"><a class="cm-page-cta" href="https://wa.me/5561995189959?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ClaraMente%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20avalia%C3%A7%C3%A3o%20neuropsicol%C3%B3gica." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+  <section class="cm-editorial-section cm-editorial-soft"><div class="cm-page-shell"><header class="cm-services-heading cm-page-heading"><span>No cotidiano</span><h2>Quando vale a pena buscar uma avaliação?</h2><p>Algumas experiências podem despertar dúvidas e motivar a busca de orientação.</p></header><div class="cm-editorial-grid"><article class="cm-editorial-card"><span class="cm-editorial-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Dificuldade para manter o foco</h3><p>Você começa várias tarefas, se distrai ou sente dificuldade de organizar prioridades.</p></article><article class="cm-editorial-card"><span class="cm-editorial-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></span><h3>Dúvidas sobre relações e estímulos</h3><p>Interações sociais, mudanças de rotina ou estímulos sensoriais podem exigir esforço.</p></article><article class="cm-editorial-card"><span class="cm-editorial-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Esquecimentos que afetam a rotina</h3><p>Perder objetos ou esquecer compromissos pode motivar uma investigação.</p></article><article class="cm-editorial-card"><span class="cm-editorial-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a8 8 0 0 1-8 8H7l-4 3V11a9 9 0 0 1 18 0Z"/></svg></span><h3>Dificuldades de aprendizagem</h3><p>Compreender como uma pessoa aprende pode orientar estratégias de apoio.</p></article></div><p class="cm-page-note">Essas experiências podem ter diferentes causas e não confirmam um diagnóstico. A avaliação investiga o contexto, a história e as hipóteses clínicas.</p><div class="cm-centered-action"><a class="cm-page-cta" href="https://wa.me/5561995189959?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ClaraMente%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20avalia%C3%A7%C3%A3o%20neuropsicol%C3%B3gica." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
       <path
         d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
     </svg><span>Conversar pelo WhatsApp</span></a></div></div></section>
@@ -697,7 +700,7 @@
           <span class="section-tag">Entenda</span>
           <h2>O que é a <span>Avaliação Neuropsicológica</span>?</h2>
           <p>A avaliação neuropsicológica investiga como você processa informações, mantém a atenção, organiza tarefas e utiliza a memória, considerando também aspectos emocionais e comportamentais.</p>
-          <p>O processo reúne entrevista clínica, histórico de vida, observações e instrumentos adequados à demanda e à modalidade de atendimento, com parecer favorável no SATEPSI quando exigido.</p>
+          <p>O processo reúne entrevista clínica, histórico de vida, observações e instrumentos adequados à demanda e à modalidade de atendimento; quando utilizados testes psicológicos, eles devem ter parecer favorável no SATEPSI e condições de aplicação compatíveis.</p>
           <p>O objetivo é compreender o funcionamento individual e orientar os próximos passos. A avaliação pode esclarecer hipóteses, inclusive quando não é possível concluir um diagnóstico.</p>
 
           
@@ -706,22 +709,22 @@
         <div class="av-what-areas">
           <div class="av-area-card">
             <div class="area-emoji cm-inline-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="4"/></svg></div>
-            <h4>TDAH</h4>
+            <h3>TDAH</h3>
             <p>Dificuldade de foco, impulsividade e hiperatividade que impactam a rotina</p>
           </div>
           <div class="av-area-card">
             <div class="area-emoji cm-inline-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a4 4 0 0 0-7 3 4 4 0 0 0-2 7 4 4 0 0 0 4 6 4 4 0 0 0 5-3V4Zm0 0a4 4 0 0 1 7 3 4 4 0 0 1 2 7 4 4 0 0 1-4 6 4 4 0 0 1-5-3"/></svg></div>
-            <h4>Autismo (TEA)</h4>
+            <h3>Autismo (TEA)</h3>
             <p>Padrões de comportamento, comunicação e interação social</p>
           </div>
           <div class="av-area-card">
             <div class="area-emoji cm-inline-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6m-12 5 2 2 4-4"/></svg></div>
-            <h4>Aprendizagem</h4>
+            <h3>Aprendizagem</h3>
             <p>Dislexia, discalculia e dificuldades no processo de aprender</p>
           </div>
           <div class="av-area-card">
             <div class="area-emoji cm-inline-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 7-5 10m7-10 5 10M7 19h10"/></svg></div>
-            <h4>Memória e Cognição</h4>
+            <h3>Memória e Cognição</h3>
             <p>Declínio cognitivo, sequelas de AVC e alterações neurológicas</p>
           </div>
         </div>
@@ -750,25 +753,25 @@
 
         <div class="av-step-card">
           <div class="av-step-number">1</div>
-          <h4>Conversa Inicial</h4>
+          <h3>Conversa Inicial</h3>
           <p>Você nos envia uma mensagem pelo WhatsApp. Sem compromisso, sem pressão. Queremos ouvir o que você está sentindo e avaliar se a avaliação neuropsicológica é pertinente para o seu caso.</p>
         </div>
 
         <div class="av-step-card">
           <div class="av-step-number">2</div>
-          <h4>Entrevista Clínica</h4>
+          <h3>Entrevista Clínica</h3>
           <p>Uma conversa aprofundada sobre a sua história: infância, escola, trabalho, relações, dificuldades. Tudo para compreender o contexto antes de qualquer instrumento.</p>
         </div>
 
         <div class="av-step-card">
           <div class="av-step-number">3</div>
-          <h4>Investigação Cognitiva</h4>
-          <p>Seleção de métodos e testes com parecer favorável no SATEPSI quando exigido, adequados à finalidade e à modalidade remota. Cada sessão é conduzida com calma e acolhimento.</p>
+          <h3>Investigação Cognitiva</h3>
+          <p>Seleção de métodos adequados à finalidade e à modalidade remota, incluindo testes psicológicos com parecer favorável no SATEPSI e normatização compatível com a forma de aplicação, quando utilizados. Cada sessão é conduzida com calma e acolhimento.</p>
         </div>
 
         <div class="av-step-card">
           <div class="av-step-number">4</div>
-          <h4>Devolutiva Humanizada</h4>
+          <h3>Devolutiva Humanizada</h3>
           <p>Mais do que entregar um documento, a devolutiva é um momento de compreensão. Explicamos os resultados com clareza, respondemos todas as suas dúvidas e orientamos os próximos passos.</p>
         </div>
 
@@ -781,7 +784,7 @@
     <div class="container">
       <div class="av-profile-grid">
 
-        <img src="../images/victor.jpeg" alt="Victor Hugo dos Santos Souza – Psicólogo CRP 01/28225" class="av-profile-photo" />
+        <img src="../images/victor.jpeg" alt="Victor Hugo dos Santos Souza – Psicólogo CRP 01/28225" class="av-profile-photo" width="1254" height="1254" decoding="async" loading="lazy" />
 
         <div class="av-profile-info">
           <h2>Victor Hugo dos Santos Souza</h2>
@@ -821,7 +824,7 @@
         <div class="av-whom-card">
           <div class="av-whom-icon">👤</div>
           <div>
-            <h4>Adultos com suspeita de TDAH</h4>
+            <h3>Adultos com suspeita de TDAH</h3>
             <p>Dificuldade de concentração, desorganização crônica, impulsividade e a sensação de não conseguir render como deveria.</p>
           </div>
         </div>
@@ -829,7 +832,7 @@
         <div class="av-whom-card">
           <div class="av-whom-icon">🌟</div>
           <div>
-            <h4>Adultos com suspeita de Autismo (TEA)</h4>
+            <h3>Adultos com suspeita de Autismo (TEA)</h3>
             <p>Dificuldade em interações sociais, hipersensibilidade sensorial, necessidade de rotinas e a sensação de "sempre ter sido diferente".</p>
           </div>
         </div>
@@ -837,7 +840,7 @@
         <div class="av-whom-card">
           <div class="av-whom-icon">👧</div>
           <div>
-            <h4>Crianças com dificuldades escolares</h4>
+            <h3>Crianças com dificuldades escolares</h3>
             <p>Notas baixas, dificuldade de acompanhar a turma, desatenção ou comportamento desafiador que não encontram explicação.</p>
           </div>
         </div>
@@ -845,7 +848,7 @@
         <div class="av-whom-card">
           <div class="av-whom-icon">👴</div>
           <div>
-            <h4>Idosos com queixas de memória</h4>
+            <h3>Idosos com queixas de memória</h3>
             <p>Esquecimentos frequentes, confusão mental ou dificuldade com tarefas que antes eram automáticas.</p>
           </div>
         </div>
@@ -853,7 +856,7 @@
         <div class="av-whom-card">
           <div class="av-whom-icon">🏥</div>
           <div>
-            <h4>Pessoas pós-AVC ou traumatismo</h4>
+            <h3>Pessoas pós-AVC ou traumatismo</h3>
             <p>Alterações cognitivas após eventos neurológicos que precisam ser compreendidas para direcionar a reabilitação.</p>
           </div>
         </div>
@@ -861,7 +864,7 @@
         <div class="av-whom-card">
           <div class="av-whom-icon">📋</div>
           <div>
-            <h4>Demandas de avaliação para diferentes finalidades</h4>
+            <h3>Demandas de avaliação para diferentes finalidades</h3>
             <p>Demandas escolares, clínicas, administrativas ou judiciais que requerem investigação neuropsicológica estruturada.</p>
           </div>
         </div>
@@ -883,71 +886,71 @@
       <div class="faq-list">
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
+          <button type="button" class="faq-question" id="faq-pergunta-1" aria-expanded="true" aria-controls="faq-resposta-1">
             A avaliação é totalmente online?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+<div class="faq-answer" id="faq-resposta-1" role="region" aria-labelledby="faq-pergunta-1">
             <p>O atendimento online pode ser uma modalidade segura e efetiva quando adequado às necessidades da pessoa. Antes do início, avaliamos as condições técnicas, a demanda apresentada e a pertinência da modalidade para cada caso. A viabilidade é confirmada após análise das características individuais.</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
+          <button type="button" class="faq-question" id="faq-pergunta-2" aria-expanded="true" aria-controls="faq-resposta-2">
             Quantas sessões são necessárias?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+<div class="faq-answer" id="faq-resposta-2" role="region" aria-labelledby="faq-pergunta-2">
             <p>O número de encontros varia conforme a complexidade da demanda, os instrumentos necessários e as condições da pessoa avaliada. Uma estimativa é apresentada após a entrevista inicial, e o planejamento pode ser revisto ao longo do processo.</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
+          <button type="button" class="faq-question" id="faq-pergunta-3" aria-expanded="true" aria-controls="faq-resposta-3">
             A avaliação pode investigar TDAH e Autismo?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+<div class="faq-answer" id="faq-resposta-3" role="region" aria-labelledby="faq-pergunta-3">
             <p>A avaliação neuropsicológica é um dos métodos reconhecidos pela comunidade científica para auxiliar na compreensão do funcionamento cognitivo e contribuir para o diagnóstico diferencial de TDAH, TEA (Autismo), dificuldades de aprendizagem e outras condições.</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
+          <button type="button" class="faq-question" id="faq-pergunta-4" aria-expanded="true" aria-controls="faq-resposta-4">
             Ao final da avaliação, recebo algum documento?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+<div class="faq-answer" id="faq-resposta-4" role="region" aria-labelledby="faq-pergunta-4">
             <p>Ao final do processo, quando tecnicamente indicado, é emitido documento psicológico compatível com a finalidade da avaliação e elaborado conforme as normas profissionais vigentes (Resoluções do CFP). O tipo de documento e sua pertinência são discutidos durante o processo.</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
+          <button type="button" class="faq-question" id="faq-pergunta-5" aria-expanded="true" aria-controls="faq-resposta-5">
             Vocês atendem crianças?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
-            <p>Sim, a avaliação neuropsicológica pode ser indicada para crianças com dificuldades escolares, de comportamento ou de desenvolvimento. A viabilidade do atendimento online é avaliada individualmente; quando necessário, orientamos a busca por atendimento presencial.</p>
+<div class="faq-answer" id="faq-resposta-5" role="region" aria-labelledby="faq-pergunta-5">
+            <p>Sim, a avaliação neuropsicológica pode ser indicada para crianças com dificuldades escolares, de comportamento ou de desenvolvimento. A viabilidade do atendimento online é avaliada individualmente, considerando a idade, a demanda e os instrumentos disponíveis. Para menores de idade, são observados os requisitos de autorização do responsável legal. Quando necessário, orientamos a busca por atendimento presencial.</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
+          <button type="button" class="faq-question" id="faq-pergunta-6" aria-expanded="true" aria-controls="faq-resposta-6">
             As informações são sigilosas?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
-            <p>As informações compartilhadas durante o atendimento são protegidas pelo sigilo profissional, conforme o Código de Ética do Psicólogo e a legislação aplicável. A privacidade e a segurança das pessoas atendidas são prioridades em todo o processo.</p>
+<div class="faq-answer" id="faq-resposta-6" role="region" aria-labelledby="faq-pergunta-6">
+            <p>As informações compartilhadas durante o atendimento são protegidas pelo sigilo profissional, observados os limites previstos no Código de Ética do Psicólogo e na legislação aplicável. A privacidade e a segurança das pessoas atendidas são prioridades em todo o processo.</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
+          <button type="button" class="faq-question" id="faq-pergunta-7" aria-expanded="true" aria-controls="faq-resposta-7">
             Quais as formas de pagamento?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+<div class="faq-answer" id="faq-resposta-7" role="region" aria-labelledby="faq-pergunta-7">
             <p>Aceitamos Pix, cartão de crédito e débito. Os valores e condições são informados de maneira individual e reservada durante o contato inicial pelo WhatsApp.</p>
           </div>
         </div>
@@ -972,7 +975,7 @@
       <p>Uma conversa pelo WhatsApp. Sem compromisso. Sem julgamento. Apenas o início de um caminho para se compreender melhor.</p>
 
       <a href="https://wa.me/5561995189959?text=Ol%C3%A1%20Victor!%20Vim%20pelo%20site%20e%20quero%20dar%20o%20primeiro%20passo%20para%20a%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="av-hero-btn-primary" id="final-av-cta" style="font-size: 1.1rem; padding: 18px 44px;">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
         Falar com Victor pelo WhatsApp
       </a>
 
@@ -989,6 +992,7 @@
        FOOTER SIMPLES
   ══════════════════════════════════════════════ -->
   <section class="seo-related cm-more"><div class="seo-shell"><header class="cm-services-heading"><span>Continue navegando</span><h2>Explore também</h2><p>Escolha um tema para conhecer o atendimento e esclarecer suas dúvidas.</p></header><div class="cm-more-grid"><a href="../avaliacao/index.html" class="cm-more-card" aria-current="page"><span class="cm-more-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a4 4 0 0 0-7 3 4 4 0 0 0-2 7 4 4 0 0 0 4 6 4 4 0 0 0 5-3V4Zm0 0a4 4 0 0 1 7 3 4 4 0 0 1 2 7 4 4 0 0 1-4 6 4 4 0 0 1-5-3M7 9c2 0 3 1 3 3m7-3c-2 0-3 1-3 3"/></svg></span><span class="cm-more-copy"><strong>Avaliação neuropsicológica online</strong><small>Etapas, instrumentos e devolutiva.</small></span><span class="cm-more-arrow"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></a><a href="../avaliacao-tdah-adultos/index.html" class="cm-more-card"><span class="cm-more-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="4"/></svg></span><span class="cm-more-copy"><strong>Avaliação de TDAH em adultos</strong><small>Atenção, organização e funções executivas.</small></span><span class="cm-more-arrow"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></a><a href="../avaliacao-autismo-adultos/index.html" class="cm-more-card"><span class="cm-more-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 7-5 10m7-10 5 10M7 19h10"/></svg></span><span class="cm-more-copy"><strong>Avaliação de autismo em adultos</strong><small>Desenvolvimento e diagnóstico diferencial.</small></span><span class="cm-more-arrow"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></a><a href="../psicoterapia-online/index.html" class="cm-more-card"><span class="cm-more-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg></span><span class="cm-more-copy"><strong>Psicoterapia online</strong><small>Acompanhamento psicológico em TCC.</small></span><span class="cm-more-arrow"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></a><a href="../recurso-psicotecnico/index.html" class="cm-more-card"><span class="cm-more-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6m-12 5 2 2 4-4"/></svg></span><span class="cm-more-copy"><strong>Recurso psicotécnico</strong><small>Assessoria técnica em concursos.</small></span><span class="cm-more-arrow"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></a><a href="../aguas-lindas/index.html" class="cm-more-card"><span class="cm-more-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="cm-more-copy"><strong>Atendimento em Águas Lindas de Goiás</strong><small>Informações para moradores da região.</small></span><span class="cm-more-arrow"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></a></div></div></section>
+</main>
 <footer class="footer">
     <div class="container">
       <div class="footer-bottom" style="padding: 24px 0; text-align: center;">
@@ -1000,8 +1004,8 @@
 
   <!-- WhatsApp Flutuante -->
   <a href="https://wa.me/5561995189959?text=Ol%C3%A1%20Victor!%20Vim%20pela%20p%C3%A1gina%20de%20avalia%C3%A7%C3%A3o%20e%20quero%20saber%20mais."
-    target="_blank" rel="noopener noreferrer" class="whatsapp-float" id="whatsapp-float-btn" aria-label="WhatsApp">
-    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+    target="_blank" rel="noopener noreferrer" class="whatsapp-float" id="whatsapp-float-btn" aria-label="Falar pelo WhatsApp">
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
     </svg>
   </a>
@@ -1009,7 +1013,7 @@
   <!-- Sticky CTA Mobile -->
   <div class="av-sticky-cta">
     <a href="https://wa.me/5561995189959?text=Ol%C3%A1%20Victor!%20Quero%20saber%20mais%20sobre%20a%20avalia%C3%A7%C3%A3o%20neuropsicol%C3%B3gica." target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
       Solicitar informações
     </a>
   </div>

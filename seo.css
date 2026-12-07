@@ -122,3 +122,28 @@ html{scroll-behavior:smooth;scroll-padding-top:100px}body{font-family:Inter,syst
 .rc-whom-badge{background:#edf3f9!important;color:#345e85!important;box-shadow:none!important;border:1px solid #dce5ef}.rc-whom-badge svg{width:32px;height:32px;display:block}.rc-whom-card{display:flex;flex-direction:column;align-items:center;justify-content:flex-start}.rc-whom-card p{line-height:1.7}
 @media(max-width:900px){.cm-av-centered .av-what-areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.cm-ig-restored .instagram-card-wrapper,.cm-final-grid{grid-template-columns:1fr;max-width:440px}.cm-final-person img{width:64px;height:64px}.cm-final-trust{align-items:flex-start}.cm-av-centered .av-what-areas{gap:10px}.cm-av-centered .av-area-card{padding:16px 10px}.cm-av-centered .av-area-card p{font-size:.8rem}.av-profile-photo,.rc-profile-photo{width:min(100%,280px);height:auto;aspect-ratio:1}.rc-profile-photo-wrapper{width:min(100%,280px)}}
+
+/* Auditoria final: melhorias não visuais de foco, responsividade e leitura. */
+html{scroll-padding-top:var(--cm-nav-offset,100px)}
+.cm-skip-link{position:fixed;top:10px;left:10px;z-index:3000;padding:12px 18px;background:#fff;color:#142c45;border:2px solid #345e85;border-radius:8px;transform:translateY(-180%)}
+.cm-skip-link:focus{transform:translateY(0)}
+#conteudo-principal:focus{outline:none}
+.cm-js .faq-answer[hidden]{display:none!important}.faq-answer,.faq-item.open .faq-answer{max-height:none;overflow:visible}
+html:not(.cm-js) .faq-answer{display:block;max-height:none}.faq-question{min-height:44px}
+.reveal:focus-within,.reveal:focus{opacity:1;transform:none}
+.rc-slider-arrow:disabled,.cm-carousel-arrow:disabled{opacity:.35;cursor:default;box-shadow:none}
+.rc-slider-arrow:focus-visible,.rc-slider-track:focus-visible,[data-cm-carousel] [tabindex]:focus-visible,summary:focus-visible{outline:3px solid #3977b2;outline-offset:3px}
+.hamburger{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+.mobile-menu{max-height:calc(100dvh - 90px);overflow-y:auto;overscroll-behavior:contain}
+.mobile-link{min-height:44px}
+.footer-bottom a,.footer .rc-internal-links a{color:#dce9f5!important}
+.footer-bottom p{color:#dce5ef!important}
+.cm-service-wa,.cm-demand-whatsapp{color:#147447!important}
+.cm-person-crp,.cm-more-copy small,.cm-services-heading>span{color:#486785}
+.cm-final-panel,.cm-person-content,.cm-more-copy,.cm-demand-copy,.cm-page-prof>div,.footer-col{overflow-wrap:anywhere}
+.cm-ig-restored .ig-user-info{min-width:0;overflow-wrap:anywhere}
+.cm-ig-restored .ig-follow-btn{flex-shrink:0}
+.av-area-card h3,.av-step-card h3,.av-whom-card h3,.rc-emo-card h3,.rc-whom-card h3,.rc-help-card h3,.rc-step-card h3{overflow-wrap:anywhere}
+@media(max-width:768px){body:has(.av-sticky-cta),body:has(.rc-sticky-cta){padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}.av-sticky-cta,.rc-sticky-cta{padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}.whatsapp-float,.cm-floating-wa{bottom:calc(16px + env(safe-area-inset-bottom,0px))}body:has(.av-sticky-cta) .whatsapp-float,body:has(.rc-sticky-cta) .whatsapp-float{bottom:calc(90px + env(safe-area-inset-bottom,0px))}}
+@media(max-width:1024px){html:not(.cm-js) .mobile-menu{display:flex;max-height:none}html:not(.cm-js) .navbar{position:static}html:not(.cm-js) .hamburger{display:none}}
+@media(max-width:380px){.nav-brand-sub{font-size:.68rem}.cm-ig-restored .ig-card-header{padding:12px;gap:6px}.cm-ig-restored .ig-follow-btn{font-size:.73rem;padding:7px 9px}.cm-final-person img{width:54px;height:54px}.cm-final-person{gap:10px}.cm-page-prof{flex-wrap:wrap}}
