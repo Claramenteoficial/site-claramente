@@ -8,14 +8,14 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── NAVBAR SCROLL ── */
   const navbar = document.getElementById('navbar');
   window.addEventListener('scroll', () => {
-    navbar.classList.toggle('scrolled', window.scrollY > 30);
+    if (navbar) navbar.classList.toggle('scrolled', window.scrollY > 30);
   }, { passive: true });
 
   /* ── HAMBURGER ── */
   const hamburger = document.getElementById('hamburger-btn');
   const mobileMenu = document.getElementById('mobile-menu');
 
-  hamburger.addEventListener('click', () => {
+  if (hamburger && mobileMenu) hamburger.addEventListener('click', () => {
     const isOpen = mobileMenu.classList.toggle('open');
     hamburger.classList.toggle('open', isOpen);
     hamburger.setAttribute('aria-expanded', isOpen);
@@ -23,6 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.mobile-link').forEach(link => {
     link.addEventListener('click', () => {
+      if (!mobileMenu || !hamburger) return;
       mobileMenu.classList.remove('open');
       hamburger.classList.remove('open');
       hamburger.setAttribute('aria-expanded', false);
@@ -32,12 +33,13 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── SMOOTH SCROLL ── */
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
-      const target = document.querySelector(this.getAttribute('href'));
+      const id = this.getAttribute('href').slice(1);
+      const target = id ? document.getElementById(id) : null;
       if (target) {
         e.preventDefault();
-        const offset = navbar.offsetHeight + 8;
+        const offset = (navbar?.offsetHeight || 0) + 8;
         const top = target.getBoundingClientRect().top + window.scrollY - offset;
-        window.scrollTo({ top, behavior: 'smooth' });
+        window.scrollTo({ top, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
       }
     });
   });
@@ -47,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const navLinks = document.querySelectorAll('.nav-link');
 
   const updateActive = () => {
-    const scrollY = window.scrollY + navbar.offsetHeight + 40;
+    const scrollY = window.scrollY + (navbar?.offsetHeight || 0) + 40;
     let current = '';
     sections.forEach(s => { if (s.offsetTop <= scrollY) current = s.id; });
     navLinks.forEach(l => {
@@ -59,11 +61,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ── FAQ ACCORDION ── */
   document.querySelectorAll('.faq-item').forEach(item => {
-    item.querySelector('.faq-question').addEventListener('click', () => {
+    item.querySelector('.faq-question')?.addEventListener('click', () => {
       const isOpen = item.classList.contains('open');
       document.querySelectorAll('.faq-item').forEach(i => {
         i.classList.remove('open');
-        i.querySelector('.faq-question').setAttribute('aria-expanded', false);
+        i.querySelector('.faq-question')?.setAttribute('aria-expanded', false);
       });
       if (!isOpen) {
         item.classList.add('open');
@@ -74,8 +76,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ── SCROLL REVEAL ── */
   const revealTargets = document.querySelectorAll(
-    '.esp-card, .dep-card, .sobre-card, .servico-card, .faq-item, .cta-final-card, .hero-stats, .section-tag, .section-title, .section-subtitle'
+    '.cm-person, .cm-method-grid article, .cm-demand-grid a, .faq-item, .cta-final-card, .section-title'
   );
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   revealTargets.forEach(el => el.classList.add('reveal'));
 
   const revealObserver = new IntersectionObserver(entries => {
@@ -92,7 +95,10 @@ document.addEventListener('DOMContentLoaded', () => {
     revealObserver.observe(el);
   });
 
+  }
+
   /* ── COUNTER ANIMATION ── */
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const counters = document.querySelectorAll('.stat-number');
   const counterObs = new IntersectionObserver(entries => {
     entries.forEach(entry => {
@@ -116,6 +122,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, { threshold: 0.5 });
   counters.forEach(c => counterObs.observe(c));
+
+  }
 
   /* ── WHATSAPP FLOAT TOOLTIP ── */
   const wa = document.getElementById('whatsapp-float-btn');
