@@ -5,7 +5,7 @@ Branch de prévia; não publicar sem autorização e revisão técnico-científi
 ## Estrutura
 - blog/index.html: destaque, biblioteca, filtro, busca local (não transmite termos).
 - Cada artigo possui HTML estático, URL própria, canonical, descrição, dados estruturados BlogPosting, referências, sumário, FAQ e links para serviços.
-- Ilustrações vetoriais originais em SVG no HTML, sem fotos de terceiros.
+- Capas em WebP recortadas da prévia visual gerada por IA e aprovada pelo usuário; armazenadas localmente em blog/images/. São ilustrações editoriais, não fotografias de pacientes, profissionais ou instalações reais. Versão vetorial anterior recuperável pelo histórico Git.
 - blog.css e blog.js compartilhados; sitemap ampliado, menu e rodapé interligados.
 
 ## Próximas pautas (não publicadas)
